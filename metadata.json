@@ -1,0 +1,6 @@
+{
+  "name": "Kizlyar",
+  "description": "A modern local community marketplace and directory for Kizlyar, Russia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
